@@ -182,23 +182,23 @@ export default function AddProductPage() {
 
   return (
     <div className="min-h-screen bg-[#FDFBF7] text-[#3A3A3A] p-6 pb-20">
-      <header className="max-w-3xl mx-auto flex justify-between items-center mb-8 py-4 border-b border-[#F0EBE1]">
+      <header className="max-w-3xl mx-auto flex justify-between items-center mb-8 py-4 border-b border-[#E8DEC8]">
         <div className="flex items-center gap-4">
-          <Link href="/admin/dashboard" className="text-gray-400 hover:text-[#C17C6E] transition-colors">
+          <Link href="/admin/dashboard" className="text-gray-400 hover:text-[#7A1C24] transition-colors">
             ← Back
           </Link>
           <h1 className="text-xl font-medium">Add New Product</h1>
         </div>
       </header>
 
-      <main className="max-w-3xl mx-auto bg-white p-8 rounded-xl border border-[#F0EBE1] shadow-sm">
+      <main className="max-w-3xl mx-auto bg-white p-8 rounded-xl border border-[#E8DEC8] shadow-sm">
         <form onSubmit={handleSubmit} className="space-y-6">
           
           {/* Category */}
           <div>
             <div className="flex justify-between items-center mb-2">
               <label className="block text-sm font-medium text-gray-700">Category *</label>
-              <Link href="/admin/categories" className="text-xs text-[#C17C6E] hover:underline flex items-center gap-1 font-medium">
+              <Link href="/admin/categories" className="text-xs text-[#7A1C24] hover:underline flex items-center gap-1 font-medium">
                 + Manage Categories
               </Link>
             </div>
@@ -207,7 +207,7 @@ export default function AddProductPage() {
               required 
               value={selectedCategory} 
               onChange={handleCategoryChange}
-              className="w-full border border-[#F0EBE1] rounded-md p-3 bg-[#FDFBF7] focus:outline-none focus:border-[#b08968]"
+              className="w-full border border-[#E8DEC8] rounded-md p-3 bg-[#FDFBF7] focus:outline-none focus:border-[#B58E4C]"
             >
               <option value="">Select a category</option>
               {categories.map(cat => (
@@ -219,17 +219,17 @@ export default function AddProductPage() {
           {/* Tags */}
           <div>
             <label className="block text-sm font-medium text-gray-700 mb-2">Tags (comma separated)</label>
-            <input type="text" name="tags" placeholder="e.g. Cotton, Floral Print, Summer" className="w-full border border-[#F0EBE1] rounded-md p-3 bg-[#FDFBF7] focus:outline-none focus:border-[#b08968]" />
+            <input type="text" name="tags" placeholder="e.g. Cotton, Floral Print, Summer" className="w-full border border-[#E8DEC8] rounded-md p-3 bg-[#FDFBF7] focus:outline-none focus:border-[#B58E4C]" />
           </div>
 
           {/* Trending Checkbox */}
-          <div className="flex items-center gap-3 bg-[#FDFBF7] p-4 rounded-md border border-[#F0EBE1]">
+          <div className="flex items-center gap-3 bg-[#FDFBF7] p-4 rounded-md border border-[#E8DEC8]">
             <input 
               type="checkbox" 
               id="trending-checkbox"
               checked={isTrending}
               onChange={(e) => setIsTrending(e.target.checked)}
-              className="w-5 h-5 accent-[#C17C6E] cursor-pointer"
+              className="w-5 h-5 accent-[#7A1C24] cursor-pointer"
             />
             <label htmlFor="trending-checkbox" className="text-sm font-medium text-gray-700 cursor-pointer">
               Mark as 🌟 Featured
@@ -237,7 +237,7 @@ export default function AddProductPage() {
           </div>
 
           {/* Sizes Configuration */}
-          <div className="border border-[#F0EBE1] rounded-xl p-5 bg-[#FDFBF7]/60 space-y-4">
+          <div className="border border-[#E8DEC8] rounded-xl p-5 bg-[#FDFBF7]/60 space-y-4">
             <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
               <div>
                 <label className="block text-sm font-medium text-gray-700">Product Sizes & Inventory</label>
@@ -249,21 +249,21 @@ export default function AddProductPage() {
                 <button
                   type="button"
                   onClick={() => setSizeMode('apparel')}
-                  className={`px-3 py-1.5 rounded-md font-medium transition-colors ${sizeMode === 'apparel' ? 'bg-[#C17C6E] text-white shadow-xs' : 'text-gray-600 hover:text-black'}`}
+                  className={`px-3 py-1.5 rounded-md font-medium transition-colors ${sizeMode === 'apparel' ? 'bg-[#7A1C24] text-white shadow-xs' : 'text-gray-600 hover:text-black'}`}
                 >
                   Clothing
                 </button>
                 <button
                   type="button"
                   onClick={() => setSizeMode('bedsheet')}
-                  className={`px-3 py-1.5 rounded-md font-medium transition-colors ${sizeMode === 'bedsheet' ? 'bg-[#C17C6E] text-white shadow-xs' : 'text-gray-600 hover:text-black'}`}
+                  className={`px-3 py-1.5 rounded-md font-medium transition-colors ${sizeMode === 'bedsheet' ? 'bg-[#7A1C24] text-white shadow-xs' : 'text-gray-600 hover:text-black'}`}
                 >
                   Bedsheets
                 </button>
                 <button
                   type="button"
                   onClick={() => setSizeMode('none')}
-                  className={`px-3 py-1.5 rounded-md font-medium transition-colors ${sizeMode === 'none' ? 'bg-[#C17C6E] text-white shadow-xs' : 'text-gray-600 hover:text-black'}`}
+                  className={`px-3 py-1.5 rounded-md font-medium transition-colors ${sizeMode === 'none' ? 'bg-[#7A1C24] text-white shadow-xs' : 'text-gray-600 hover:text-black'}`}
                 >
                   No Sizes (Bags)
                 </button>
@@ -280,7 +280,7 @@ export default function AddProductPage() {
                       type="button"
                       key={size}
                       onClick={() => toggleApparelSize(size)}
-                      className={`h-11 px-3.5 rounded-md text-xs font-medium transition-all border ${apparelSizes[size] ? 'bg-[#C17C6E] border-[#C17C6E] text-white shadow-xs' : 'bg-white border-[#E5E0D8] text-gray-500 hover:border-[#b08968]'}`}
+                      className={`h-11 px-3.5 rounded-md text-xs font-medium transition-all border ${apparelSizes[size] ? 'bg-[#7A1C24] border-[#7A1C24] text-white shadow-xs' : 'bg-white border-[#E5E0D8] text-gray-500 hover:border-[#B58E4C]'}`}
                     >
                       {size}
                     </button>
@@ -299,9 +299,9 @@ export default function AddProductPage() {
                       type="button"
                       key={size}
                       onClick={() => toggleBedsheetSize(size)}
-                      className={`h-11 px-5 rounded-md text-xs font-medium transition-all border flex items-center gap-2 ${bedsheetSizes[size] ? 'bg-[#C17C6E] border-[#C17C6E] text-white shadow-xs' : 'bg-white border-[#E5E0D8] text-gray-600 hover:border-[#b08968]'}`}
+                      className={`h-11 px-5 rounded-md text-xs font-medium transition-all border flex items-center gap-2 ${bedsheetSizes[size] ? 'bg-[#7A1C24] border-[#7A1C24] text-white shadow-xs' : 'bg-white border-[#E5E0D8] text-gray-600 hover:border-[#B58E4C]'}`}
                     >
-                      <span className={`w-4 h-4 rounded border flex items-center justify-center text-[10px] ${bedsheetSizes[size] ? 'border-white bg-white text-[#C17C6E]' : 'border-gray-400'}`}>
+                      <span className={`w-4 h-4 rounded border flex items-center justify-center text-[10px] ${bedsheetSizes[size] ? 'border-white bg-white text-[#7A1C24]' : 'border-gray-400'}`}>
                         {bedsheetSizes[size] ? '✓' : ''}
                       </span>
                       {size}
@@ -336,7 +336,7 @@ export default function AddProductPage() {
             </div>
             <div className="space-y-4">
               {variants.map((variant, index) => (
-                <div key={variant.id} className="p-4 border border-[#F0EBE1] rounded-lg bg-[#FDFBF7] relative">
+                <div key={variant.id} className="p-4 border border-[#E8DEC8] rounded-lg bg-[#FDFBF7] relative">
                   {variants.length > 1 && (
                     <button 
                       type="button" 
@@ -356,14 +356,14 @@ export default function AddProductPage() {
                         placeholder="e.g. Navy Blue" 
                         value={variant.color}
                         onChange={(e) => handleVariantChange(variant.id, 'color', e.target.value)}
-                        className="w-full border border-[#E5E0D8] rounded-md p-2 bg-white focus:outline-none focus:border-[#b08968]" 
+                        className="w-full border border-[#E5E0D8] rounded-md p-2 bg-white focus:outline-none focus:border-[#B58E4C]" 
                       />
                     </div>
                     
                     <div>
                       <label className="block text-xs font-medium text-gray-600 mb-1">Color Image</label>
-                      <label className={`flex flex-col items-center justify-center border border-dashed rounded-md p-2 cursor-pointer transition-colors bg-white ${variant.error ? 'border-red-400' : variant.fileName ? 'border-[#C17C6E]' : 'border-[#E5E0D8] hover:border-[#C17C6E]'}`}>
-                        <span className={`text-xs text-center truncate w-full px-2 ${variant.error ? 'text-red-500' : variant.fileName ? 'text-[#C17C6E]' : 'text-gray-500'}`}>
+                      <label className={`flex flex-col items-center justify-center border border-dashed rounded-md p-2 cursor-pointer transition-colors bg-white ${variant.error ? 'border-red-400' : variant.fileName ? 'border-[#7A1C24]' : 'border-[#E5E0D8] hover:border-[#7A1C24]'}`}>
+                        <span className={`text-xs text-center truncate w-full px-2 ${variant.error ? 'text-red-500' : variant.fileName ? 'text-[#7A1C24]' : 'text-gray-500'}`}>
                           {variant.fileName ? variant.fileName : 'Click to upload image'}
                         </span>
                         {variant.error && <span className="text-[10px] text-red-400 text-center">{variant.error}</span>}
@@ -384,7 +384,7 @@ export default function AddProductPage() {
             <button
               type="button"
               onClick={addVariant}
-              className="mt-3 text-sm text-[#C17C6E] font-medium hover:underline flex items-center gap-1"
+              className="mt-3 text-sm text-[#7A1C24] font-medium hover:underline flex items-center gap-1"
             >
               + Add another color
             </button>
@@ -395,7 +395,7 @@ export default function AddProductPage() {
             type="submit" 
             disabled={isSubmitting}
             className={`w-full text-white py-3 rounded-md font-medium transition-colors mt-4 ${
-              isSubmitting ? 'bg-gray-400 cursor-not-allowed' : 'bg-[#C17C6E] hover:bg-[#b08968]'
+              isSubmitting ? 'bg-gray-400 cursor-not-allowed' : 'bg-[#7A1C24] hover:bg-[#B58E4C]'
             }`}
           >
             {isSubmitting ? 'UPLOADING & SAVING...' : 'SAVE PRODUCT'}

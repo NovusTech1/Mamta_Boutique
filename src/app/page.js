@@ -9,7 +9,7 @@ export default async function CustomerCataloguePage() {
   if (!hasSupabaseConfig) {
     return (
       <div className="min-h-screen flex items-center justify-center bg-[#FDFBF7] px-6">
-        <div className="max-w-lg rounded-2xl border border-[#F0EBE1] bg-white p-8 text-center shadow-sm">
+        <div className="max-w-lg rounded-2xl border border-[#E8DEC8] bg-white p-8 text-center shadow-sm">
           <p className="text-lg font-medium text-[#3A3A3A]">Catalogue is not connected yet.</p>
           <p className="mt-3 text-sm text-gray-500">
             Add the Supabase environment variables to enable live product data.

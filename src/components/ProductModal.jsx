@@ -22,7 +22,7 @@ export default function ProductModal({ product, onClose }) {
     <div className="fixed inset-0 z-[100] flex items-center justify-center p-4 sm:p-6 bg-black/90 backdrop-blur-sm" onClick={onClose}>
       <div className="relative w-full max-w-lg bg-white rounded-xl overflow-hidden shadow-2xl" onClick={e => e.stopPropagation()}>
         
-        <button onClick={onClose} className="absolute top-4 right-4 z-10 bg-white/90 text-black w-8 h-8 rounded-full flex items-center justify-center hover:bg-[#C17C6E] hover:text-white transition-colors shadow-sm">
+        <button onClick={onClose} className="absolute top-4 right-4 z-10 bg-white/90 text-black w-8 h-8 rounded-full flex items-center justify-center hover:bg-[#7A1C24] hover:text-white transition-colors shadow-sm">
           ✕
         </button>
 
@@ -64,7 +64,7 @@ export default function ProductModal({ product, onClose }) {
                 {sizeOptions.map(size => {
                   const isAvailable = sizes[size] === true;
                   return (
-                    <div key={size} className={`flex flex-1 min-w-[50px] items-center justify-center h-8 text-xs px-2 rounded-md transition-all text-center ${isAvailable ? 'border border-[#C17C6E] text-[#3A3A3A] font-medium' : 'bg-gray-100 text-gray-300'}`}>
+                    <div key={size} className={`flex flex-1 min-w-[50px] items-center justify-center h-8 text-xs px-2 rounded-md transition-all text-center ${isAvailable ? 'border border-[#7A1C24] text-[#3A3A3A] font-medium' : 'bg-gray-100 text-gray-300'}`}>
                       {size}
                     </div>
                   );

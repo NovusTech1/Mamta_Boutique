@@ -1,0 +1,13 @@
+C:\mamta_boutique\ShriLaxmi\src\app\admin\layout.jsx
+C:\mamta_boutique\ShriLaxmi\src\app\admin\add\page.jsx
+C:\mamta_boutique\ShriLaxmi\src\app\admin\categories\page.jsx
+C:\mamta_boutique\ShriLaxmi\src\app\admin\dashboard\page.jsx
+C:\mamta_boutique\ShriLaxmi\src\app\admin\login\page.jsx
+C:\mamta_boutique\ShriLaxmi\src\app\admin\manage\page.jsx
+C:\mamta_boutique\ShriLaxmi\src\app\product\[id]\page.jsx
+C:\mamta_boutique\ShriLaxmi\src\components\Catalogue.jsx
+C:\mamta_boutique\ShriLaxmi\src\components\Footer.jsx
+C:\mamta_boutique\ShriLaxmi\src\components\Navbar.jsx
+C:\mamta_boutique\ShriLaxmi\src\components\ProductCard.jsx
+C:\mamta_boutique\ShriLaxmi\src\components\ProductGallery.jsx
+C:\mamta_boutique\ShriLaxmi\src\components\ProductModal.jsx

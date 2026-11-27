@@ -45,7 +45,7 @@ export default function Catalogue({ initialProducts, initialCategories = [] }) {
                 <button
                   key={cat}
                   onClick={() => setSelectedCategory(cat)}
-                  className={`whitespace-nowrap px-4 py-1.5 md:py-2 rounded-full text-xs md:text-sm transition-colors border ${selectedCategory === cat ? 'bg-[#C17C6E] border-[#C17C6E] text-white' : 'bg-white border-[#E5E0D8] text-gray-600 hover:border-[#b08968]'}`}
+                  className={`whitespace-nowrap px-4 py-1.5 md:py-2 rounded-full text-xs md:text-sm transition-colors border ${selectedCategory === cat ? 'bg-[#7A1C24] border-[#7A1C24] text-white' : 'bg-white border-[#E5E0D8] text-gray-600 hover:border-[#B58E4C]'}`}
                 >
                   {cat}
                 </button>
@@ -61,7 +61,7 @@ export default function Catalogue({ initialProducts, initialCategories = [] }) {
                 <button
                   key={size}
                   onClick={() => setSelectedSize(size)}
-                  className={`whitespace-nowrap px-4 py-1.5 md:py-2 rounded-full text-xs md:text-sm transition-colors border ${selectedSize === size ? 'bg-[#C17C6E] border-[#C17C6E] text-white' : 'bg-white border-[#E5E0D8] text-gray-600 hover:border-[#b08968]'}`}
+                  className={`whitespace-nowrap px-4 py-1.5 md:py-2 rounded-full text-xs md:text-sm transition-colors border ${selectedSize === size ? 'bg-[#7A1C24] border-[#7A1C24] text-white' : 'bg-white border-[#E5E0D8] text-gray-600 hover:border-[#B58E4C]'}`}
                 >
                   {size}
                 </button>

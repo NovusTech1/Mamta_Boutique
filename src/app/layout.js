@@ -2,8 +2,11 @@ import "./globals.css";
 import { Toaster } from 'react-hot-toast';
 
 export const metadata = {
-  title: "Shri Laxmi",
-  description: "Catalogue website for Shri laxmi the ethnic wear brand for women",
+  title: "Mamta Boutique",
+  description: "Catalogue website for Mamta Boutique, a premium fashion brand",
+  icons: {
+    icon: "/images/logo-mamta.jpg",
+  },
 };
 
 export default function RootLayout({ children }) {

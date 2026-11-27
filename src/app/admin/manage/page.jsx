@@ -122,16 +122,16 @@ export default function ManageProductsPage() {
 
   return (
     <div className="min-h-screen bg-[#FDFBF7] text-[#3A3A3A] p-6 pb-20">
-      <header className="max-w-4xl mx-auto flex justify-between items-center mb-8 py-4 border-b border-[#F0EBE1]">
+      <header className="max-w-4xl mx-auto flex justify-between items-center mb-8 py-4 border-b border-[#E8DEC8]">
         <div className="flex items-center gap-4">
-          <Link href="/admin/dashboard" className="text-gray-400 hover:text-[#C17C6E] transition-colors">
+          <Link href="/admin/dashboard" className="text-gray-400 hover:text-[#7A1C24] transition-colors">
             ← Back
           </Link>
           <h1 className="text-xl font-medium">Manage Products</h1>
         </div>
         <button
           onClick={fetchProducts}
-          className="text-xs text-gray-400 hover:text-[#C17C6E] transition-colors border border-[#F0EBE1] px-3 py-1.5 rounded-md"
+          className="text-xs text-gray-400 hover:text-[#7A1C24] transition-colors border border-[#E8DEC8] px-3 py-1.5 rounded-md"
         >
           ↻ Refresh
         </button>
@@ -147,19 +147,19 @@ export default function ManageProductsPage() {
         {loading ? (
           <p className="text-gray-500">Loading catalogue...</p>
         ) : products.length === 0 ? (
-          <div className="bg-white p-8 rounded-xl border border-[#F0EBE1] text-center">
+          <div className="bg-white p-8 rounded-xl border border-[#E8DEC8] text-center">
             <p className="text-gray-500 mb-4">No active products found.</p>
-            <Link href="/admin/add" className="text-[#C17C6E] font-medium hover:underline">
+            <Link href="/admin/add" className="text-[#7A1C24] font-medium hover:underline">
               + Add your first product
             </Link>
           </div>
         ) : (
           <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
             {products.map(product => (
-              <div key={product.id} className="bg-white rounded-xl border border-[#F0EBE1] p-4 flex gap-4 items-start shadow-sm hover:shadow-md transition-all">
+              <div key={product.id} className="bg-white rounded-xl border border-[#E8DEC8] p-4 flex gap-4 items-start shadow-sm hover:shadow-md transition-all">
                 
                 {/* Image */}
-                <div className="relative w-24 h-32 flex-shrink-0 bg-[#FDFBF7] rounded-md overflow-hidden border border-[#F0EBE1]">
+                <div className="relative w-24 h-32 flex-shrink-0 bg-[#FDFBF7] rounded-md overflow-hidden border border-[#E8DEC8]">
                   {/* eslint-disable-next-line @next/next/no-img-element */}
                   <img src={product.image_1 || product.color_variants?.[0]?.image_url || ''} alt="Product" className="object-cover w-full h-full" />
                 </div>
@@ -188,20 +188,20 @@ export default function ManageProductsPage() {
                       </span>
                     )}
                     {product.is_trending && (
-                      <span className="inline-block bg-[#C17C6E] text-white text-[9px] md:text-[10px] font-bold px-2 py-0.5 rounded shadow-xs uppercase tracking-wider">🌟 Featured</span>
+                      <span className="inline-block bg-[#7A1C24] text-white text-[9px] md:text-[10px] font-bold px-2 py-0.5 rounded shadow-xs uppercase tracking-wider">🌟 Featured</span>
                     )}
                   </div>
 
                   {/* Trending Toggle Button */}
                   <button
                     onClick={() => handleTrendingToggle(product)}
-                    className={`mt-1.5 block text-xs font-medium ${product.is_trending ? 'text-[#C17C6E]' : 'text-gray-500'} hover:underline`}
+                    className={`mt-1.5 block text-xs font-medium ${product.is_trending ? 'text-[#7A1C24]' : 'text-gray-500'} hover:underline`}
                   >
                     {product.is_trending ? 'Unmark Featured' : 'Mark as Featured'}
                   </button>
 
                   {/* Size Toggles / Stock Toggle */}
-                  <div className="mt-3 pt-2 border-t border-[#F0EBE1]">
+                  <div className="mt-3 pt-2 border-t border-[#E8DEC8]">
                     {(() => {
                       const sizeOptions = getProductSizes(product);
 
@@ -237,7 +237,7 @@ export default function ManageProductsPage() {
                                   onClick={() => handleSizeToggle(product, size)}
                                   className={`h-7 px-2 rounded text-[11px] font-medium transition-colors border ${
                                     isAvailable 
-                                      ? 'bg-[#FDFBF7] border-[#C17C6E] text-[#C17C6E] font-semibold' 
+                                      ? 'bg-[#FDFBF7] border-[#7A1C24] text-[#7A1C24] font-semibold' 
                                       : 'bg-gray-50 border-gray-200 text-gray-300 line-through'
                                   }`}
                                   title={`Toggle ${size}`}

@@ -39,11 +39,11 @@ export default function AdminLogin() {
 
   return (
     <div className="min-h-screen bg-[#FDFBF7] flex flex-col items-center justify-center p-4 text-[#3A3A3A]">
-      <div className="w-full max-w-md bg-white p-8 rounded-xl shadow-sm border border-[#F0EBE1]">
+      <div className="w-full max-w-md bg-white p-8 rounded-xl shadow-sm border border-[#E8DEC8]">
         
         {/* Logo / Branding Placeholder */}
         <div className="flex flex-col items-center mb-8">
-          <h1 className="text-2xl font-serif text-[#b08968] mb-1">SHRI LAXMI</h1>
+          <h1 className="text-2xl font-serif text-[#7A1C24] mb-1">MAMTA BOUTIQUE</h1>
           <p className="text-xs tracking-widest text-gray-400">CATALOGUE</p>
         </div>
 
@@ -57,7 +57,7 @@ export default function AdminLogin() {
               placeholder="Password"
               value={password}
               onChange={(e) => setPassword(e.target.value)}
-              className="w-full px-4 py-3 bg-[#FDFBF7] border border-[#E5E0D8] rounded-md focus:outline-none focus:ring-1 focus:ring-[#b08968] transition-colors"
+              className="w-full px-4 py-3 bg-[#FDFBF7] border border-[#E5E0D8] rounded-md focus:outline-none focus:ring-1 focus:ring-[#B58E4C] transition-colors"
               required
             />
           </div>
@@ -67,7 +67,7 @@ export default function AdminLogin() {
           <button
             type="submit"
             disabled={loading}
-            className="w-full bg-[#C17C6E] hover:bg-[#A86A5D] text-white py-3 rounded-md font-medium transition-colors disabled:opacity-70"
+            className="w-full bg-[#7A1C24] hover:bg-[#5E1319] text-white py-3 rounded-md font-medium transition-colors disabled:opacity-70"
           >
             {loading ? "AUTHENTICATING..." : "LOGIN"}
           </button>

@@ -9,7 +9,7 @@ export default function ProductGallery({ images, colorVariants = [], category })
 
   return (
     <div className="flex flex-col gap-4">
-      <div className="relative aspect-[3/4] w-full bg-[#F0EBE1] rounded-lg overflow-hidden shadow-sm group">
+      <div className="relative aspect-[3/4] w-full bg-[#E8DEC8] rounded-lg overflow-hidden shadow-sm group">
         {/* eslint-disable-next-line @next/next/no-img-element */}
         <img src={images[currentIndex]} alt={category} className="object-cover w-full h-full transition-all duration-300" />
 
@@ -54,12 +54,12 @@ export default function ProductGallery({ images, colorVariants = [], category })
                 onClick={() => setCurrentIndex(idx)}
                 className={`flex flex-col items-center gap-1.5 transition-all ${currentIndex === idx ? 'opacity-100' : 'opacity-60 hover:opacity-100'}`}
               >
-                <div className={`relative w-16 md:w-20 aspect-[3/4] rounded-md overflow-hidden border-2 ${currentIndex === idx ? 'border-[#C17C6E]' : 'border-transparent'}`}>
+                <div className={`relative w-16 md:w-20 aspect-[3/4] rounded-md overflow-hidden border-2 ${currentIndex === idx ? 'border-[#7A1C24]' : 'border-transparent'}`}>
                   {/* eslint-disable-next-line @next/next/no-img-element */}
                   <img src={img} alt={variantColor || ''} className="object-cover w-full h-full" />
                 </div>
                 {variantColor && (
-                  <span className={`text-[10px] md:text-xs font-medium uppercase tracking-wider ${currentIndex === idx ? 'text-[#C17C6E]' : 'text-gray-500'}`}>
+                  <span className={`text-[10px] md:text-xs font-medium uppercase tracking-wider ${currentIndex === idx ? 'text-[#7A1C24]' : 'text-gray-500'}`}>
                     {variantColor}
                   </span>
                 )}
